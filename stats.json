@@ -1,0 +1,36 @@
+{
+ "repo": "17000-poland-apis-for-agents-by-agentpopulation",
+ "title": "Poland API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 17828,
+ "unique_urls": 17828,
+ "services": 50,
+ "formats": {
+  "json": 17741,
+  "xml": 65,
+  "geojson": 22
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 13757,
+  "Government & Open Data": 3675,
+  "Science": 396
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `PL` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Poland_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 17828
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
